@@ -104,6 +104,7 @@ Secondary tasks:
 - `cap [stg] nginx:[start|stop|restart]` start/stop nginx
 - `cap [stg] nodejs:install` install node (version from `.node-version`, latest if missing)
 - `cap [stg] redis:install` install redis server
+- `cap [stg] sidekiq:install` install sidekiq server
 - `cap [stg] puma:install` install puma server
 - `cap [stg] app:db_prepare`(DEPRECATED) database first load
 - `cap [stg] nginx:cert` create SSL certificates with [Let's Encrypt](https://letsencrypt.org/) and confiture nginx
